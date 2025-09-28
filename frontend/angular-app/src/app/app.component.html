@@ -1,0 +1,13 @@
+<div class="container">
+    <h1>Customer Feedback Classifier</h1>
+    <textarea [(ngModel)]="feedbackText" rows="4" cols="50" placeholder="Enter feedback..."></textarea>
+    <br><br>
+    <button (click)="submitFeedback('transformer')">Predict with Transformer</button>
+    <button (click)="submitFeedback('baseline')">Predict with Baseline</button>
+
+    <div *ngIf="result">
+        <h2>Result:</h2>
+        <pre>{{ result | json }}</pre>
+    </div>
+</div>
+"""
